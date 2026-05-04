@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Ensayo Brinell",
+  "description": "Una simulación interactiva del ensayo de dureza Brinell con zoom detallado y explicaciones teóricas sobre las propiedades de los materiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
